@@ -50,7 +50,6 @@
     "@type": "Organization",
     "name": "RL Computec",
     "url": "https://rlcomputec.com.br",
-    "logo": "https://rlcomputec.com.br/logo.png",
     "description": "Sistemas de gestão inteligente para pequenas e médias empresas. Soluções em ERP, estoque, financeiro, NF-e e TEF.",
     "sameAs": [
       "https://www.facebook.com/rlcomputec_sistemas",
@@ -387,8 +386,19 @@
   <header class="fixed top-0 w-full z-sticky bg-surface/85 backdrop-blur-md border-b border-outline-variant/30 shadow-sm" role="banner">
     <nav class="max-w-container-max mx-auto px-page-x-mobile md:px-page-x flex items-center justify-between h-16" aria-label="Navegação principal">
       <a href="/" class="flex items-center gap-2 text-heading-sm font-bold text-brand-teal no-underline" aria-label="RL Computec - Página inicial">
-        <svg width="28" height="28" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"/>
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="headerLogo" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#006480"/>
+              <stop offset="100%" stop-color="#007ea1"/>
+            </linearGradient>
+          </defs>
+          <path d="M16 3L27 9.5V22.5L16 29L5 22.5V9.5L16 3Z" fill="url(#headerLogo)"/>
+          <rect x="10" y="10.5" width="12" height="8" rx="1" fill="white" opacity="0.95"/>
+          <rect x="11.5" y="12" width="9" height="2" rx="0.5" fill="#006480" opacity="0.85"/>
+          <rect x="11.5" y="15" width="6" height="1.3" rx="0.5" fill="#006480" opacity="0.6"/>
+          <path d="M14 18.5V20H18V18.5" fill="white"/>
+          <rect x="12.5" y="20" width="7" height="1" rx="0.5" fill="white"/>
         </svg>
         RL Computec
       </a>
@@ -1225,8 +1235,19 @@
       <nav class="grid grid-cols-1 md:grid-cols-4 gap-8" aria-label="Links do rodapé">
         <div class="md:col-span-2 space-y-3">
           <a href="/" class="inline-flex items-center gap-2 text-heading-sm text-surface-bright font-bold no-underline">
-            <svg width="24" height="24" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"/>
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="footerLogo" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#74d2f9"/>
+                  <stop offset="100%" stop-color="#a1e1ff"/>
+                </linearGradient>
+              </defs>
+              <path d="M16 3L27 9.5V22.5L16 29L5 22.5V9.5L16 3Z" fill="url(#footerLogo)"/>
+              <rect x="10" y="10.5" width="12" height="8" rx="1" fill="#0a1e25" opacity="0.95"/>
+              <rect x="11.5" y="12" width="9" height="2" rx="0.5" fill="#74d2f9" opacity="0.85"/>
+              <rect x="11.5" y="15" width="6" height="1.3" rx="0.5" fill="#74d2f9" opacity="0.6"/>
+              <path d="M14 18.5V20H18V18.5" fill="#0a1e25"/>
+              <rect x="12.5" y="20" width="7" height="1" rx="0.5" fill="#0a1e25"/>
             </svg>
             RL Computec
           </a>
